@@ -11,7 +11,7 @@ the complete set of Kraken Tech coding conventions, you'll need to [apply for a 
 here][jobs] 😜.
 
 [group]: https://octopusenergy.group/
-[jobs]: https://kraken.tech/jobs
+[jobs]: https://kraken.tech/working-at-kraken
 
 Contents:
 
